@@ -2,8 +2,8 @@
 
   <PropertyGroup>
     <TargetFramework>net35</TargetFramework>
-    <AssemblyTitle>Streamlined Toolbar 2</AssemblyTitle>
-    <AssemblyVersion>2.1.0</AssemblyVersion>
+    <AssemblyTitle>Streamlined Toolbar 2 Temporary Fix</AssemblyTitle>
+    <AssemblyVersion>2.1.1</AssemblyVersion>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
     <LangVersion>latest</LangVersion>

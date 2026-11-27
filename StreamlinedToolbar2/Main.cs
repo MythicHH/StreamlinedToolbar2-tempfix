@@ -6,7 +6,7 @@ namespace StreamlinedToolbar
 {
     public class Mod : IUserMod
     {
-        public string Name => "Streamlined Toolbar 2";
+        public string Name => "Streamlined Toolbar 2 Temporary Fix";
         public string Description => "Moves some toolbar items around to make it more usable";
 
         public void OnEnabled()
